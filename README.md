@@ -180,5 +180,5 @@ Este projeto é disponibilizado **apenas para fins educacionais**, como parte de
 
 ---
 
-**Desenvolvido por:** *[seu nome aqui]*
-**Curso:** Digital Innovation One (DIO)
+**Desenvolvido por:** *Victor Honma*
+
